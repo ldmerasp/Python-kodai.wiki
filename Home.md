@@ -1,1 +1,1 @@
-Welcome to the ldme wiki!
+Sveiki atvyke į LDME wiki!
